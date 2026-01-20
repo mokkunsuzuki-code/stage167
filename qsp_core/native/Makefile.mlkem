@@ -1,0 +1,30 @@
+# MIT License © 2025 Motohiro Suzuki
+# Stage157B: ML-KEM (Kyber) native wrapper
+
+CC      := clang
+CFLAGS  := -O2 -fPIC -std=c11 -Wall -Wextra \
+           -I../../vendor/PQClean/common \
+           -I../../vendor/PQClean/crypto_kem/ml-kem-768/clean
+
+LDFLAGS := -dynamiclib
+OUT     := libqsp_mlkem_wrapper.dylib
+
+SRCS := \
+    mlkem_wrapper.c \
+    ../../vendor/PQClean/crypto_kem/ml-kem-768/clean/kem.c \
+    ../../vendor/PQClean/crypto_kem/ml-kem-768/clean/indcpa.c \
+    ../../vendor/PQClean/crypto_kem/ml-kem-768/clean/poly.c \
+    ../../vendor/PQClean/crypto_kem/ml-kem-768/clean/polyvec.c \
+    ../../vendor/PQClean/crypto_kem/ml-kem-768/clean/ntt.c \
+    ../../vendor/PQClean/crypto_kem/ml-kem-768/clean/reduce.c \
+    ../../vendor/PQClean/crypto_kem/ml-kem-768/clean/cbd.c \
+    ../../vendor/PQClean/crypto_kem/ml-kem-768/clean/verify.c \
+    ../../vendor/PQClean/crypto_kem/ml-kem-768/clean/symmetric-shake.c \
+    ../../vendor/PQClean/common/randombytes.c \
+    ../../vendor/PQClean/common/fips202.c
+
+all:
+	$(CC) $(CFLAGS) $(SRCS) $(LDFLAGS) -o $(OUT)
+
+clean:
+	rm -f $(OUT)

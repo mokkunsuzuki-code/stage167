@@ -1,0 +1,70 @@
+{
+  "checks": [
+    {
+      "detail": "len=137",
+      "name": "parse_chlo",
+      "ok": true
+    },
+    {
+      "detail": "len=205",
+      "name": "parse_shlo",
+      "ok": true
+    },
+    {
+      "detail": "match",
+      "name": "sanity_client_nonce",
+      "ok": true
+    },
+    {
+      "detail": "match",
+      "name": "sanity_session_id",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "verify_chlo_signature",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "verify_shlo_signature",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "match_session_key",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "negative_section_present",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "neg_tampered_signature_must_fail",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "neg_truncated_chlo_must_fail_parse",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "neg_bad_magic_must_fail_decode",
+      "ok": true
+    }
+  ],
+  "derived": {
+    "session_key_hex": "bd572702c963635f8bca8c9ada4fd8ad8a52413e0daf0345333d21866ed22eef"
+  },
+  "errors": [],
+  "ok": true,
+  "source": {
+    "case_index": 0,
+    "kind": "file",
+    "path": "tests/vectors/stage161_vectors.json"
+  },
+  "stage": "162"
+}

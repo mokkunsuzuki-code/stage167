@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "QSP Stage162 Interop Harness Schema",
+  "description": "MIT License © 2025 Motohiro Suzuki. Stage162 interop I/O schema.",
+  "type": "object",
+  "required": ["ok", "stage", "source", "checks", "derived", "errors"],
+  "properties": {
+    "ok": { "type": "boolean" },
+    "stage": { "type": "string" },
+    "source": {
+      "type": "object",
+      "properties": {
+        "kind": { "type": "string" },
+        "path": { "type": "string" },
+        "case_index": { "type": "integer" }
+      },
+      "required": ["kind"]
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "ok", "detail"],
+        "properties": {
+          "name": { "type": "string" },
+          "ok": { "type": "boolean" },
+          "detail": { "type": "string" }
+        }
+      }
+    },
+    "derived": {
+      "type": "object",
+      "properties": {
+        "session_key_hex": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "errors": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": true
+}

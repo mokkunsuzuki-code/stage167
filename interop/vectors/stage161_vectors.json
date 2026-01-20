@@ -1,0 +1,40 @@
+{
+  "handshake": {
+    "cfg": {
+      "enable_qkd": true,
+      "kem_alg": "toy_kem",
+      "key_len": 32,
+      "sig_alg": "ed25519"
+    },
+    "derived": {
+      "session_key_hex": "bd572702c963635f8bca8c9ada4fd8ad8a52413e0daf0345333d21866ed22eef"
+    },
+    "fixed_inputs": {
+      "client_nonce_hex": "22222222222222222222222222222222",
+      "env": {
+        "QSP_ED25519_SK_B64": "ERERERERERERERERERERERERERERERERERERERERERE=",
+        "QSP_QKD_SEED": "stage161-qkd-seed",
+        "QSP_TOY_KEM_SEED": "stage161-toy-kem-seed"
+      },
+      "session_id_u64": 3689348814741910323
+    },
+    "transcript": {
+      "chlo_hex": "0001000000010100020000001022222222222222222222222222222222001000000020d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c97787370011000000400d0d0cba2abfb659e38e58594b32f8ac6f94d327aa67ea3f4463ce3bc9cc48511b8339073121f238d8321367095924a078f7a79be6e53f80c3c2876098b55e0d",
+      "shlo_hex": "000100000001020003000000083333333333333333000400000020b5cccc8ea3b0d7def18c26dc7ba5dc48ddf4b02a4495611aad8c2975717d67480005000000203e19ed59642e36f2aa96202690b6e4d5a0d88c859499a24a3b6ee4004ac39821001000000020d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c97787370011000000402d489a3c06422a222383566d3f843427e93eee63199711e6d36dd01e29ac21f86f5d9c556f13f7833712cb396db252335569f30f58213bc8454907c3fd52190c"
+    }
+  },
+  "negative": {
+    "bad_magic_header_hex": "4e4f5045010001000000000000000000000000000000000000000000",
+    "tampered_shlo_signature_verifies": false,
+    "truncated_chlo_hex": "0001000000010100020000001022222222222222222222222222222222001000000020d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c97787370011000000400d0d0cba2abfb659e38e58594b32f8ac6f94d327aa67ea3f4463ce3bc9cc48511b8339073121f238d8321367095924a078f7a79be6e53f80c3c2876098"
+  },
+  "notes": [
+    "This file is a test vector set for re-implementations.",
+    "Do NOT treat toy_kem/qkd as secure; research prototype."
+  ],
+  "stage": "161",
+  "wire": {
+    "magic": "QSP0",
+    "version": 1
+  }
+}

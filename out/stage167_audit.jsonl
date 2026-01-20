@@ -1,0 +1,6 @@
+{"ts_ms": 1768831853443, "event_type": "FAILOVER", "epoch": 1, "mode": "PQC_ONLY", "reason": "QKD_UNAVAILABLE", "budget_bytes": 0, "detail": "Stage167-A: handshake derive keys WITHOUT QKD mix"}
+{"ts_ms": 1768832988707, "event_type": "FAILOVER", "epoch": 1, "mode": "PQC_ONLY", "reason": "QKD_UNAVAILABLE", "budget_bytes": 0, "detail": "Stage167-A: handshake derive keys WITHOUT QKD mix"}
+{"ts_ms": 1768832993756, "event_type": "FAILOVER", "epoch": 2, "mode": "PQC_ONLY", "reason": "QKD_UNAVAILABLE", "qber": 0.0, "budget_bytes": 0, "detail": "Stage167-A: rekey derive keys WITHOUT QKD mix (client)"}
+{"ts_ms": 1768832993757, "event_type": "FAILOVER", "epoch": 2, "mode": "PQC_ONLY", "reason": "QKD_UNAVAILABLE", "qber": 0.0, "budget_bytes": 0, "detail": "Stage167-A: rekey derive keys WITHOUT QKD mix (server)"}
+{"ts_ms": 1768832998784, "event_type": "FAILOVER", "epoch": 3, "mode": "PQC_ONLY", "reason": "QKD_UNAVAILABLE", "qber": 0.0, "budget_bytes": 0, "detail": "Stage167-A: rekey derive keys WITHOUT QKD mix (client)"}
+{"ts_ms": 1768832998785, "event_type": "FAILOVER", "epoch": 3, "mode": "PQC_ONLY", "reason": "QKD_UNAVAILABLE", "qber": 0.0, "budget_bytes": 0, "detail": "Stage167-A: rekey derive keys WITHOUT QKD mix (server)"}
